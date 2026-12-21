@@ -24,6 +24,23 @@ export function registerSource(adapter: SourceAdapter): void {
     throw new Error(`Source "${id}" is already registered.`);
   }
 
+  const { capabilities } = adapter.source;
+  if (capabilities.search && !adapter.search) {
+    throw new Error(`Source "${id}" declares search but has no search adapter.`);
+  }
+  if (capabilities.mangaDetails && !adapter.getMangaDetails) {
+    throw new Error(`Source "${id}" declares manga details but has no details adapter.`);
+  }
+  if (capabilities.chapters && !adapter.getMangaDetails) {
+    throw new Error(`Source "${id}" declares chapters but has no details adapter.`);
+  }
+  if (capabilities.pageImages && !adapter.getChapterPages) {
+    throw new Error(`Source "${id}" declares page images but has no page adapter.`);
+  }
+  if (capabilities.externalReader && !adapter.getExternalReaderUrl) {
+    throw new Error(`Source "${id}" declares an external reader but has no reader URL adapter.`);
+  }
+
   adapters.set(id, adapter);
 }
 
