@@ -51,3 +51,34 @@ download, cache, or republish chapter images unless explicitly permitted.
 
 The shared contract and registry are implemented. No external source is enabled yet.
 Each candidate source must be reviewed and tested before registration.
+
+
+## Dynamic source catalog — future architecture
+
+Nyora's shared engine is a useful architectural reference, not a runtime dependency
+for MangaVerse. Its public implementation separates the source catalogue from the
+parser engine and uses a versioned manifest to discover parser updates independently
+of application releases.
+
+MangaVerse will adopt only the parts that fit its existing TypeScript architecture:
+
+1. Keep source metadata (id, display name, language, content type, capabilities,
+   review status, version, and integration mode) separate from adapter code.
+2. Give each adapter a stable id and explicit version so catalogue changes can be
+   reviewed and rolled back independently.
+3. Load the catalogue from a controlled, versioned manifest in a later phase;
+   never execute arbitrary remote JavaScript or download unreviewed parser code.
+4. Keep the existing approval gate authoritative. A manifest entry cannot enable a
+   source unless its review status is approved and its permissions are documented.
+5. Add health checks and last-verified timestamps so unavailable sources can be
+   marked degraded or disabled instead of appearing as working.
+6. Preserve the current SourceAdapter contract and implement approved sources as
+   TypeScript adapters inside this Next.js project.
+
+Not planned for the MVP:
+- Embedding Nyora's Kotlin/GraalVM runtime or operating a separate JVM parser service.
+- Importing a whole third-party parser catalogue without reviewing each source.
+- Proxying, caching, or re-hosting chapter images without explicit permission.
+
+This keeps the MVP small, compatible with the current stack, and maintainable from
+the existing GitHub workflow.
