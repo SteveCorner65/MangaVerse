@@ -1,30 +1,47 @@
 # Initial Source Candidate Review
 
-This is a preliminary policy screen, not legal advice or final approval. Re-check the current terms before enabling any adapter.
+This is a preliminary policy screen, not legal advice or final approval. Re-check current terms before enabling any adapter.
 
-## MangaDex — conditional candidate
+## MangaDex — technical candidate, disabled pending review
 
-- Official API documentation: https://api.mangadex.org/docs/
-- API acceptable-use policy: https://gitlab.com/mangadex-pub/mangadex-api-docs/-/blob/main/index.md
-- The API is public and free only for projects that comply with its acceptable-use policy.
-- Required: credit MangaDex; credit scanlation groups when chapter reading is offered; honor scanlation-group removal requests.
-- Prohibited by the published policy: advertisements and paid services on the app/site.
-- MangaVerse's current no-ads/no-paid-services direction is compatible in principle, but the source is not enabled yet.
-- Before implementation, verify current API limitations, image delivery rules, request limits, and whether the intended reader/translation flow is permitted.
+- Official API: https://api.mangadex.org/docs/
+- Official API policy: https://gitlab.com/mangadex-pub/mangadex-api-docs/-/blob/main/index.md
+- The public API is free only for projects that comply with its acceptable-use policy.
+- Required: credit MangaDex; credit scanlation groups when chapter reading is offered; honor written content-removal requests from active scanlation-group leaders.
+- The policy prohibits advertisements and paid services on the app/site. MangaVerse's no-ads/no-paid-services model is compatible in principle.
+- The API supports language-filtered manga/chapter queries and a chapter image manifest endpoint.
+- MangaDex's published rate-limit documentation describes a global per-IP limit and a separate chapter-image-manifest limit. These figures are historical documentation and must be rechecked before launch; implement conservative throttling and honor 429 responses.
+- MangaVerse must show MangaDex attribution and the chapter's scanlation-group names in the reader and provide a working removal-request process.
+- MangaDex is not approved yet for MangaVerse's machine-translation overlay. That specific use must be reviewed separately before enabling translation for these chapters.
+- The implementation must filter to safe-rated content and must not bypass unavailable chapters or removal restrictions.
 
-Decision: **candidate for technical review; not yet enabled**.
+Decision: **technical adapter may be prototyped, but remains disabled until policy and translation review is complete**.
+
+## Manga Arabia — outbound link only
+
+- Official terms: https://www.mangaarabia.com/node/146
+- The terms state that public copying, modification, display, distribution, and derivative use of site content require prior written permission.
+- No public integration API or permission for third-party in-reader display was confirmed in this review.
+
+Decision: **outbound link only unless written permission is obtained**.
+
+## WEBTOON — outbound link only
+
+- Official terms: https://www.webtoons.com/en/terms
+- The terms prohibit unauthorized crawling/scraping, redistribution, and translating or creating derivative works from digital content.
+- No permission for third-party in-reader chapter display or MangaVerse translation was found.
+
+Decision: **outbound link only unless written permission is obtained**.
 
 ## MANGA Plus by SHUEISHA — outbound link only
 
 - Official FAQ: https://mangaplus.shueisha.co.jp/faq/eng/
 - Terms: https://mangaplus.shueisha.co.jp/terms/eng/
-- MANGA Plus is an official free reading service, but its terms restrict public transmission, translation, duplication, distribution, and alteration of its website/content beyond private use.
-- Therefore MangaVerse must not extract, proxy, rehost, translate, or display MANGA Plus chapters inside its own reader without explicit permission.
-- A simple link to the official service may be offered, subject to the applicable terms.
+- Its terms restrict public transmission, translation, duplication, distribution, and alteration of its website/content beyond the limited personal-use license.
 
 Decision: **outbound link only; no chapter adapter**.
 
-## Arabic sources
+## Arabic-source search
 
 No Arabic source is approved yet. Evaluate candidates individually for:
 - written permission or a documented public API;
@@ -32,4 +49,4 @@ No Arabic source is approved yet. Evaluate candidates individually for:
 - attribution and removal requirements;
 - rate limits and technical stability.
 
-Do not infer permission from a source being publicly accessible or from an existing third-party extension.
+Do not infer permission from public accessibility or an existing third-party extension.
