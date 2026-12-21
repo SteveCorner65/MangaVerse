@@ -50,3 +50,66 @@ No Arabic source is approved yet. Evaluate candidates individually for:
 - rate limits and technical stability.
 
 Do not infer permission from public accessibility or an existing third-party extension.
+
+## Arabic candidates from Keiyoushi
+
+The current Keiyoushi repository index was screened for source entries whose language is exactly `ar` and whose extension-level content warning is exactly `CONTENT_WARNING_SAFE`. Only those Arabic entries were added to the MangaVerse catalog as **disabled, pending-review, outbound-link candidates**.
+
+This is a metadata import only. It does not install extension APK/JAR files, execute extension code, scrape pages, proxy images, or grant permission to display or translate chapters. Every candidate remains unavailable until its live status, ownership/terms, content scope, attribution requirements, and permission for the intended integration are checked.
+
+- [CloudInsect](https://cloudinsect.com)
+- [Dragon Ball Multiverse](https://www.dragonball-multiverse.com)
+- [Fastest Manga](https://www.fastestmanga.com/ar)
+- [Manga Club](https://www.mangaclub.net)
+- [Manga Million](https://mangamillion.shueisha.co.jp)
+- [Manga Multi](https://www.mangamulti.com)
+- [NamiComi](https://namicomi.com)
+- [The Library of Ohara](https://thelibraryofohara.com)
+- [YSK Comics](https://www.ysk-comics.com)
+- [Alkhariqun](https://skrolls.alkhariqun.com)
+- [Anyone Manga](https://anyonemanga.com)
+- [أريا مانجا](https://ar.kenmanga.com)
+- [AriaToon](https://ariatoon.com)
+- [Azora](https://azorafly.com)
+- [ComicsGate](https://www.comicsgate.net)
+- [Comic Verse](https://arcomixverse.blogspot.com)
+- [Despair Manga](https://despair-world.com)
+- [شبكة كونان العربية](https://manga.detectiveconanar.com)
+- [Dilar](https://dilar.tube)
+- [EShadow](https://eshadow.net)
+- [Hijala](https://hijala.com)
+- [Hizo Manga](https://hizomanga.net)
+- [Kawii Manga](https://kawaiimanga.org)
+- [Lava Scans](https://lavascans.com)
+- [Loner Translations](https://loner-tl.blogspot.com)
+- [مانجا العاشق](https://3asq.online)
+- [Manga Ai Land](https://manga-ai-land.blogspot.com)
+- [MangaCloud](https://mangacloud.online)
+- [MangaDar](https://mangadar.com)
+- [مانجا ليك](https://mangaleknet.com)
+- [مانجا لينك](https://link-manga.net)
+- [MangaLionz](https://manga-lionz.org)
+- [Manga Origin](https://teammangaorigin.blogspot.com)
+- [MangaSpark](https://sparkmanga.net)
+- [Manga Starz](https://starzmanga.org)
+- [MangaSwat](https://meshmanga.com)
+- [Manga Tales](https://www.mangatales.com)
+- [MangaTek](https://mangatek.com)
+- [MangaTik](https://mangatik.com)
+- [MangaTime](https://mangatime.org)
+- [Manhatok](https://manhatok.blogspot.com)
+- [Murim](https://murim-manga.blogspot.com)
+- [Niji Translations](https://niji-translations.com)
+- [Oduto](https://nb19u.blogspot.com)
+- [مانجا اون لاين](https://www.onma.me)
+- [REUO MANGA](https://mgadoji.blogspot.com)
+- [Rocks Manga](https://rocksmanga.com)
+- [StellarSaber](https://stellarsaber.pro)
+- [Team X](https://fareeqx.com)
+- [XSano Manga](https://www.xsano-manga.com)
+- [Yokai](https://yokai-team.blogspot.com)
+
+Source index: https://github.com/keiyoushi/extensions/blob/repo/index.json
+
+Entries with NSFW or mixed-content warnings were excluded from this import. The SAFE classification is the repository's metadata, not an independent guarantee about every page on the destination site.
+
