@@ -107,7 +107,7 @@ export const sourceCatalog: readonly SourceCatalogEntry[] = [
     lastVerifiedAt: null,
     externalUrl: "https://mangaplus.shueisha.co.jp/",
     notes: "رابط خارجي فقط؛ لا يوجد تكامل لعرض الفصول داخل MangaVerse.",
-  },,
+  },
   {
     source: {
       id: "keiyoushi-cloudinsect",
