@@ -120,3 +120,14 @@ h1 span, .section-heading h2 span { color: var(--purple); }
 .auth-home { display: block; margin-top: 22px; color: var(--muted); font-size: 12px; text-align: center; }
 .auth-home:hover { color: var(--purple); }
 @media (max-width: 480px) { .auth-card { padding: 24px 19px; } }
+
+
+/* User dashboard */
+.dashboard-card { text-align: center; }
+.dashboard-eyebrow { justify-content: center; margin-bottom: 15px; }
+.dashboard-title { font-size: 27px; letter-spacing: 0; }
+.dashboard-info { display: grid; gap: 8px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: #100d1b; }
+.dashboard-info span, .dashboard-note { color: var(--muted); font-size: 12px; }
+.dashboard-info strong { color: #e9ddff; font-size: 14px; overflow-wrap: anywhere; }
+.dashboard-note { line-height: 1.9; margin: 18px 0; }
+.dashboard-logout { margin-top: 4px; }
