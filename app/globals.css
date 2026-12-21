@@ -163,3 +163,8 @@ h1 span, .section-heading h2 span { color: var(--purple); }
   .source-card { min-height: auto; }
   .source-card p { min-height: auto; }
 }
+
+.topbar-links { display: inline-flex; align-items: center; gap: 10px; }
+.topbar-source { padding: 9px 12px; color: #d9ccff; font-size: 12px; }
+.topbar-source:hover { color: #fff; }
+.dashboard-sources-link { width: 100%; justify-content: center; margin-bottom: 12px; }
