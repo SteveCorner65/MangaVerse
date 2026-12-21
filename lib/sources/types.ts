@@ -84,3 +84,26 @@ export interface SourceAdapter {
 
   getExternalReaderUrl?(chapterId: string): Promise<string>;
 }
+
+
+export type SourceCatalogAvailability =
+  | "pending_review"
+  | "internal_reader"
+  | "external_link"
+  | "disabled";
+
+export type SourceHealthStatus =
+  | "not_checked"
+  | "healthy"
+  | "degraded"
+  | "unavailable";
+
+export type SourceCatalogEntry = {
+  source: MangaSource;
+  version: string;
+  availability: SourceCatalogAvailability;
+  healthStatus: SourceHealthStatus;
+  lastVerifiedAt: string | null;
+  externalUrl?: string;
+  notes: string;
+};
