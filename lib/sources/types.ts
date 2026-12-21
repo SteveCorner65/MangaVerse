@@ -75,9 +75,11 @@ export type MangaSource = {
 export interface SourceAdapter {
   readonly source: MangaSource;
 
-  search(query: SourceSearchQuery): Promise<MangaSummary[]>;
+  search?(query: SourceSearchQuery): Promise<MangaSummary[]>;
 
-  getMangaDetails(mangaId: string): Promise<MangaDetails>;
+  getMangaDetails?(mangaId: string): Promise<MangaDetails>;
 
-  getChapterPages(chapterId: string): Promise<ChapterPage[]>;
+  getChapterPages?(chapterId: string): Promise<ChapterPage[]>;
+
+  getExternalReaderUrl?(chapterId: string): Promise<string>;
 }
