@@ -38,7 +38,7 @@ export default function Home() {
             لتبقى داخل القصة من أول صفحة إلى آخر فصل.
           </p>
           <div className="hero-actions">
-            <a className="primary-button" href="#features">اكتشف التجربة <span aria-hidden="true">←</span></Link>
+            <Link className="primary-button" href="#features">اكتشف التجربة <span aria-hidden="true">←</span></Link>
             <span className="coming-soon">الإطلاق التجريبي قريباً</span>
           </div>
           <div className="hero-meta">
