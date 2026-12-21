@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const features = [
   {
     number: "01",
@@ -20,10 +22,10 @@ export default function Home() {
   return (
     <main className="site-shell">
       <nav className="topbar">
-        <a className="brand" href="/" aria-label="MangaVerse الرئيسية">
+        <Link className="brand" href="/" aria-label="MangaVerse الرئيسية">
           <span className="brand-mark">M</span>
           <span>Manga<span className="brand-accent">Verse</span></span>
-        </a>
+        </Link>
         <span className="topbar-note">مساحة القراءة القادمة</span>
       </nav>
 
@@ -36,7 +38,7 @@ export default function Home() {
             لتبقى داخل القصة من أول صفحة إلى آخر فصل.
           </p>
           <div className="hero-actions">
-            <a className="primary-button" href="#features">اكتشف التجربة <span aria-hidden="true">←</span></a>
+            <a className="primary-button" href="#features">اكتشف التجربة <span aria-hidden="true">←</span></Link>
             <span className="coming-soon">الإطلاق التجريبي قريباً</span>
           </div>
           <div className="hero-meta">
@@ -84,7 +86,7 @@ export default function Home() {
       </section>
 
       <footer className="footer">
-        <a className="brand footer-brand" href="/"><span className="brand-mark">M</span><span>Manga<span className="brand-accent">Verse</span></span></a>
+        <Link className="brand footer-brand" href="/"><span className="brand-mark">M</span><span>Manga<span className="brand-accent">Verse</span></span></Link>
         <span>نبنيها خطوة بخطوة.</span>
         <span>© {new Date().getFullYear()} MangaVerse</span>
       </footer>
