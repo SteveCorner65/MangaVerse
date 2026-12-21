@@ -26,7 +26,7 @@ export default function Home() {
           <span className="brand-mark">M</span>
           <span>Manga<span className="brand-accent">Verse</span></span>
         </Link>
-        <span className="topbar-note">مساحة القراءة القادمة</span>
+        <Link className="topbar-auth" href="/auth">تسجيل الدخول</Link>
       </nav>
 
       <section className="hero">
@@ -39,7 +39,7 @@ export default function Home() {
           </p>
           <div className="hero-actions">
             <Link className="primary-button" href="#features">اكتشف التجربة <span aria-hidden="true">←</span></Link>
-            <span className="coming-soon">الإطلاق التجريبي قريباً</span>
+            <span className="coming-soon">ابدأ بإنشاء حسابك مجاناً</span>
           </div>
           <div className="hero-meta">
             <span><i /> English → العربية</span>
