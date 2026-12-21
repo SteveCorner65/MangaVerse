@@ -44,6 +44,7 @@ export type ChapterSummary = {
   chapterNumber: number | null;
   publishedAt: string | null;
   sourceUrl: string;
+  scanlationGroupNames: string[];
 };
 
 export type ChapterPage = {
