@@ -35,7 +35,8 @@ export default async function Dashboard({ searchParams }: DashboardProps) {
           <strong dir="ltr">{user.email}</strong>
         </div>
         <p className="dashboard-note">نعمل حالياً على تجهيز مكتبتك ومحفظة الرصيد وأدوات الترجمة.</p>
-        <Link className="primary-button dashboard-sources-link" href="/sources">استكشاف المصادر <span aria-hidden="true">←</span></Link>
+        <Link className="primary-button dashboard-sources-link" href="/search">البحث عن مانغا ومانهوا <span aria-hidden="true">←</span></Link>
+        <Link className="auth-home" href="/sources">استكشاف المصادر</Link>
         <LogoutButton />
         <Link className="auth-home" href="/">العودة إلى الصفحة الرئيسية</Link>
       </section>
