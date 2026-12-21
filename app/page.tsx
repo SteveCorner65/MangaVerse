@@ -26,7 +26,7 @@ export default function Home() {
           <span className="brand-mark">M</span>
           <span>Manga<span className="brand-accent">Verse</span></span>
         </Link>
-        <div className="topbar-links"><Link className="topbar-source" href="/sources">المصادر</Link><Link className="topbar-auth" href="/auth">تسجيل الدخول</Link></div>
+        <div className="topbar-links"><Link className="topbar-source" href="/search">البحث</Link><Link className="topbar-source" href="/sources">المصادر</Link><Link className="topbar-auth" href="/auth">تسجيل الدخول</Link></div>
       </nav>
 
       <section className="hero">
