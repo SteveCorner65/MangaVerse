@@ -1,23 +1,35 @@
+import { getCatalogEntry } from "./catalog";
 import type { MangaSource, SourceAdapter } from "./types";
 
 /**
  * Central registry for source adapters.
  *
- * Only sources that have passed a rights/terms review should be enabled
- * and registered here. Do not add a source merely because its pages are
- * technically accessible.
+ * A source must be approved in both the adapter definition and the central
+ * catalog before it can be registered for internal use.
  */
 const adapters = new Map<string, SourceAdapter>();
 
 export function registerSource(adapter: SourceAdapter): void {
-  const { id, enabled, reviewStatus } = adapter.source;
+  const { id, enabled, reviewStatus, integrationMode } = adapter.source;
 
   if (!id.trim()) {
     throw new Error("A source must have a non-empty id.");
   }
 
-  if (!enabled || reviewStatus !== "approved") {
-    throw new Error(`Source "${id}" is not approved for use.`);
+  const catalogEntry = getCatalogEntry(id);
+  if (
+    !enabled ||
+    reviewStatus !== "approved" ||
+    !catalogEntry ||
+    !catalogEntry.source.enabled ||
+    catalogEntry.source.reviewStatus !== "approved" ||
+    catalogEntry.availability !== "internal_reader" ||
+    integrationMode === "outbound_link" ||
+    catalogEntry.source.integrationMode === "outbound_link"
+  ) {
+    throw new Error(
+      `Source "${id}" is not approved and enabled for the internal reader.`,
+    );
   }
 
   if (adapters.has(id)) {
