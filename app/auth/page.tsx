@@ -51,7 +51,7 @@ export default function AuthPage() {
         if (error) throw error;
 
         if (data.session) {
-          window.location.assign("/");
+          window.location.assign("/dashboard");
           return;
         }
         setMessage("تم إنشاء طلب التسجيل. افحص بريدك الإلكتروني واضغط رابط التأكيد لإكمال إنشاء الحساب.");
@@ -61,7 +61,7 @@ export default function AuthPage() {
           password,
         });
         if (error) throw error;
-        window.location.assign("/");
+        window.location.assign("/dashboard");
         return;
       }
     } catch (error) {
