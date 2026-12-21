@@ -1,4 +1,4 @@
-import type { SourceCatalogEntry } from "./types";
+import type { SourceCatalogEntry, SourceLanguage } from "./types";
 
 /**
  * Central source directory.
@@ -6,7 +6,7 @@ import type { SourceCatalogEntry } from "./types";
  * "external_link" means MangaVerse only links to the provider's official site.
  * It does not grant permission to embed, scrape, proxy, translate, or store content.
  */
-export const sourceCatalog: SourceCatalogEntry[] = [
+export const sourceCatalog: readonly SourceCatalogEntry[] = [
   {
     source: {
       id: "mangadex",
@@ -115,10 +115,24 @@ export function getCatalogEntry(sourceId: string): SourceCatalogEntry | null {
 }
 
 export function getCatalogByLanguage(
-  language: "ar" | "en" | "multi",
-): SourceCatalogEntry[] {
+  language: SourceLanguage,
+): readonly SourceCatalogEntry[] {
   return sourceCatalog.filter(
     ({ source }) =>
       source.language === language || source.language === "multi",
+  );
+}
+
+/**
+ * Returns only sources explicitly approved and enabled for the internal reader.
+ * External-link entries are never eligible for in-reader content access.
+ */
+export function getReaderCatalogEntries(): readonly SourceCatalogEntry[] {
+  return sourceCatalog.filter(
+    ({ source, availability }) =>
+      source.enabled &&
+      source.reviewStatus === "approved" &&
+      availability === "internal_reader" &&
+      source.integrationMode !== "outbound_link",
   );
 }
