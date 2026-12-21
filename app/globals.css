@@ -131,3 +131,35 @@ h1 span, .section-heading h2 span { color: var(--purple); }
 .dashboard-info strong { color: #e9ddff; font-size: 14px; overflow-wrap: anywhere; }
 .dashboard-note { line-height: 1.9; margin: 18px 0; }
 .dashboard-logout { margin-top: 4px; }
+
+
+/* Source directory */
+.sources-shell { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+.sources-header { max-width: 720px; padding: 72px 0 34px; }
+.sources-header h1 { margin: 16px 0 12px; font-size: clamp(38px, 6vw, 58px); }
+.sources-header h1 span { color: var(--purple); }
+.sources-header p { color: var(--muted); font-size: 14px; line-height: 2; }
+.source-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding: 12px 0 28px; }
+.source-card { min-height: 245px; padding: 22px; border: 1px solid var(--line); border-radius: 16px; background: linear-gradient(145deg, #1d172b, #171321); }
+.source-card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.source-icon { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 12px; background: #8b5cf622; color: #d9caff; font: 700 17px Arial, sans-serif; }
+.source-status { padding: 6px 10px; border: 1px solid var(--line); border-radius: 999px; color: #d9ccff; font-size: 10px; white-space: nowrap; }
+.source-status.pending { border-color: #d6a85a55; background: #d6a85a12; color: #f3d49c; }
+.source-status.external { background: #ffffff08; color: #c9bfd8; }
+.source-card h2 { margin: 18px 0 5px; font-size: 19px; direction: ltr; text-align: right; }
+.source-language { color: #bba8f4; font-size: 11px; }
+.source-card p { min-height: 67px; margin: 12px 0 17px; color: var(--muted); font-size: 12px; line-height: 1.9; }
+.source-link { display: inline-flex; align-items: center; gap: 8px; color: #d9caff; font-size: 12px; font-weight: 700; }
+.source-link:hover { color: #fff; }
+.source-disabled { color: #d8bd88; font-size: 11px; }
+.sources-note { margin: 8px 0 55px; padding: 18px 20px; border: 1px solid #a78bfa30; border-radius: 14px; background: #8b5cf610; }
+.sources-note strong { color: #e4d8ff; font-size: 13px; }
+.sources-note p { margin: 7px 0 0; color: var(--muted); font-size: 12px; line-height: 2; }
+@media (max-width: 680px) {
+  .sources-shell { width: min(100% - 36px, 520px); }
+  .sources-header { padding: 52px 0 25px; text-align: center; }
+  .sources-header .eyebrow { justify-content: center; }
+  .source-grid { grid-template-columns: 1fr; }
+  .source-card { min-height: auto; }
+  .source-card p { min-height: auto; }
+}
